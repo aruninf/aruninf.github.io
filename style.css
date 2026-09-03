@@ -477,6 +477,7 @@ section { position: relative; z-index: 1; }
 .app-header.disport { background: rgba(26,58,107,0.4); }
 .app-header.yourfish { background: rgba(15,92,107,0.3); }
 .app-header.theplatform { background: rgba(74,35,90,0.3); }
+.app-header.jobwish { background: rgba(26,107,58,0.3); }
 
 .app-name {
   font-family: var(--font-heading);
