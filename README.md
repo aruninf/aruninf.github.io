@@ -55,3 +55,6 @@ Focused on on-time delivery, user experience, and app optimization
 📩 Email: aruninf@infinitysoftsystems.com  🔗 GitHub: github.com/aruninf
 
 Let's build amazing mobile applications together! 🚀
+
+---
+**Author & Keywords:** Arun Kumar (`aruninf`) · `arunandroid` · `androidarun` · `arun android` · `arundidauli` · `android arun` · `arun kumar`
